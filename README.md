@@ -1,4 +1,4 @@
-ace Sentimental Analysis
+Face Sentimental Analysis
 Overview
 Face Sentimental Analysis is a project designed to detect and interpret human emotions from facial expressions using advanced machine learning and computer vision techniques. This tool provides real-time emotion recognition from images and video feeds.
 
